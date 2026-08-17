@@ -1,0 +1,52 @@
+# Build output
+build/
+out/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.out
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# IDE files
+.vs/
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables / secrets
+.env
+.env.*
+config/secrets.json
+
+# Future local database files
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Temporary files
+*.tmp
+*.temp
